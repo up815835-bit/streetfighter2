@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Street Fighter 2</title>
+    <style>
+        html, 
+        body {
+            padding: 0;
+            margin: 0;
+            height: 100%;
+        }
+
+        body {
+            display: flex;
+        }
+        body,
+        canvas {
+             background-color: black;
+            /*margin: 0;*/
+        }
+
+        canvas {
+            width: 100%;
+            object-fit: cover;
+            Image-rendering: crisp-edges;
+            Image-rendering: pixelated;
+        }
+
+        img {
+            display: absolute;   
+        } /* Introducing image with img; the browser loads it while parsing the HTML. */
+
+       
+    </style>
+    <script type="module" src="./src/index.js"></script>
+</head>
+<body>
+    <canvas width = "384" height="224"></canvas>
+    <img src="./images/background.png" alt="background" hidden/>
+    <img src="./images/misc.png" alt = "misc" hidden/>
+    <img src="./images/sagat.png" alt="sagat" hidden/>
+    <img src="./images/cammy.png" alt="cammy" hidden/>
+</body>
+</html>
