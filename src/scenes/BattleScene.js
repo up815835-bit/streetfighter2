@@ -25,11 +25,13 @@ export class BattleScene {
     constructor() {
         this.stage = new KenStage();
         
+        this.startRound();
+        
         this.overlays = [
             new StatusBar(this.fighters),
             new FpsCounter(),
         ];
-        this.startRound();
+        
     }
 
     getFighterEntityClass(id) {

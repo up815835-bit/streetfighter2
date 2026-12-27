@@ -89,17 +89,17 @@ export class Sagat extends Fighter {
         ['heavy-kick-3', [[[9, 2062, 117, 118], [82, 113]], PushBox.IDLE, HurtBox.IDLE, [-82, -85, 60, 26]]],
         
         // Sagat Hit in the face
-        ['hit-face-1', [[[3, 3220, 66, 123], [33, 117]], PushBox.IDLE, HurtBox.IDLE]],
-        ['hit-face-2', [[[84, 3222, 78, 121], [39, 107]], PushBox.IDLE, HurtBox.IDLE]],
-        ['hit-face-3', [[[163, 3224, 77, 119], [39, 98]], PushBox.IDLE, HurtBox.IDLE]],
-        ['hit-face-4', [[[245, 3224, 79, 119], [40, 90]], PushBox.IDLE, HurtBox.IDLE, [-110, -90, 90, 26]]],
+        ['hit-face-1', [[[3, 3220, 66, 123], [33, 118]], PushBox.IDLE, HurtBox.IDLE]],
+        ['hit-face-2', [[[84, 3222, 78, 121], [39, 116]], PushBox.IDLE, HurtBox.IDLE]],
+        ['hit-face-3', [[[163, 3224, 77, 119], [39, 114]], PushBox.IDLE, HurtBox.IDLE]],
+        ['hit-face-4', [[[245, 3224, 79, 119], [40, 114]], PushBox.IDLE, HurtBox.IDLE, [-110, -90, 90, 26]]],
         
         // Sagat Hit in the body
-        ['hit-body-1', [[[7, 3104, 94, 110], [47, 120]], PushBox.IDLE, HurtBox.IDLE]],
-        ['hit-body-2', [[[114, 3115, 103, 99], [52, 119]], PushBox.IDLE, HurtBox.IDLE]],
-        ['hit-body-3', [[[232, 3118, 105, 96], [53, 113]], PushBox.IDLE, HurtBox.IDLE, [-82, -85, 60, 26]]],           
+        ['hit-body-1', [[[7, 3104, 94, 110], [47, 105]], PushBox.IDLE, HurtBox.IDLE]],
+        ['hit-body-2', [[[114, 3115, 103, 99], [52, 94]], PushBox.IDLE, HurtBox.IDLE]],
+        ['hit-body-3', [[[232, 3118, 105, 96], [53, 91]], PushBox.IDLE, HurtBox.IDLE, [-82, -85, 60, 26]]],           
         
-        // Sagat
+        // Sagat stun
         ['stun-3', [[[3, 4315, 66, 123], [33, 113]], PushBox.IDLE, HurtBox.IDLE, [-82, -85, 60, 26]]],
     ]); 
     

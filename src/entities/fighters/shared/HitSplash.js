@@ -7,7 +7,7 @@ export class HitSplash {
     animationTimer = 0;
     image = document.querySelector('img[alt="decals"]');
         
-    constructor (x, y, playerId, onEnd) {
+    constructor (x, y, playerId,time, onEnd) {
         this.position = { x, y };
         this.playerId = playerId;
         this.onEnd = onEnd;  

@@ -24,9 +24,6 @@ import * as  DEBUG from '../../utils/fighterDebug.js';
 export class Fighter {
 // constructor(playerId, onAttackHit) {//velocity) 
 
-
-
-
     frames = new Map();
     image =  new Image();
 
@@ -716,8 +713,8 @@ export class Fighter {
             // const hurtName = ['head', 'body', 'feet'];
             
             const hitPosition ={
-                x: (actualHitBox.x + (actualHitBox.width / 2) + actualOpponentHurtBox.width + (actualOpponentHurtBox.width / 2)) / 2,
-                y: (actualHitBox.y + (actualHitBox.height / 2) + actualOpponentHurtBox.height + (actualOpponentHurtBox.height / 2)) / 2,
+                x: (actualHitBox.x + (actualHitBox.width / 2) + actualOpponentHurtBox.x + (actualOpponentHurtBox.width / 2)) / 2,
+                y: (actualHitBox.y + (actualHitBox.height / 2) + actualOpponentHurtBox.y + (actualOpponentHurtBox.height / 2)) / 2,
             };
 
             hitPosition.x -= 4 - Math.random() * 8;
@@ -725,7 +722,7 @@ export class Fighter {
 
             this.onAttackHit(
                 time,
-                this.playerId, this.opponent.playerId, hitPosition, attackStrength,
+                this.playerId, this.opponent.playerId, hitPosition,
                 this.states[this.currentState].attackStrength,
             );
             
@@ -823,7 +820,7 @@ export class Fighter {
         //this.direction = this.getDirection();
         //}
 
-        this.direction = this.getDirection();
+        // this.direction = this.getDirection();
 
         this.states[this.currentState].update(time, context);
         this.updateSlide(time);

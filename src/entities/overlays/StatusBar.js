@@ -135,7 +135,7 @@ export class StatusBar {
     }
 
     updateKoIcon(time) {
-        if(this.healthbars.every[(healthBar) => healthBar.hitPoints > HEALTH_CRITICAL_HIT_POINTS]) return;
+        if(this.healthbars.every((healthBar) => healthBar.hitPoints > HEALTH_CRITICAL_HIT_POINTS)) return;
         if (time.previous < this.koAnimationTimer + KO_FLASH_DELAY[this.koFrame]) return ;
 
         this.koFrame = 1 - this.koFrame;
@@ -168,7 +168,7 @@ export class StatusBar {
             
             context.fillRect(
                 208 + Math.floor(this.healthbars[1].hitPoints), 21, 
-                HEALTH_MAX_HIT_POINTS - Math.floor(this.healthbars[0].hitPoints), 9,
+                HEALTH_MAX_HIT_POINTS - Math.floor(this.healthbars[1].hitPoints), 9,
             );         
     }
 

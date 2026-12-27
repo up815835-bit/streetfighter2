@@ -62,12 +62,12 @@ export class Cammy extends Fighter {
         ['jump-up-7', [[[1086, 492, 57, 121],[29,96]],PushBox.JUMP]],
 
         // Cammy jumps Forwards/Backwards
-        ['jump-roll-6', [[[598, 499, 75, 89],[38,96]],PushBox.JUMP]],
-        ['jump-roll-5', [[[469, 510, 104, 55],[52,93]],PushBox.JUMP]],
-        ['jump-roll-4', [[[376,485, 82, 64],[41,96]],PushBox.JUMP]],
-        ['jump-roll-3', [[[258, 462, 100, 93],[50,96]],PushBox.JUMP]],
-        ['jump-roll-2', [[[119, 490, 118, 64],[59,96]],PushBox.JUMP]],
-        ['jump-roll-1', [[[5, 494, 100, 99],[50,96]],PushBox.JUMP]],
+        ['jump-roll-6', [[[598, 499, 75, 89],[38,76]],PushBox.JUMP]],
+        ['jump-roll-5', [[[469, 510, 104, 55],[52,60]],PushBox.JUMP]],
+        ['jump-roll-4', [[[376,485, 82, 64],[41,64]],PushBox.JUMP]],
+        ['jump-roll-3', [[[258, 462, 100, 93],[50,78]],PushBox.JUMP]],
+        ['jump-roll-2', [[[119, 490, 118, 64],[59,64]],PushBox.JUMP]],
+        ['jump-roll-1', [[[5, 494, 100, 99],[50,81]],PushBox.JUMP]],
         //['jump-roll-7', [[[1086, 492, 57, 121],[29,96]],PushBox.JUMP]],
         
         // Cammy first/last frame
@@ -125,19 +125,19 @@ export class Cammy extends Fighter {
         //['heavy-kick-4', [[[313, 1830, 136, 108],[99,103]],PushBox.IDLE]],
         
         // Cammy Hit in the face
-        ['hit-face-1', [[[362, 345, 72, 91], [36, 117]], PushBox.IDLE, HurtBox.IDLE]],
-        ['hit-face-2', [[[443, 347, 82, 89], [41, 107]], PushBox.IDLE, HurtBox.IDLE]],
-        ['hit-face-3', [[[545, 350, 96, 86], [48, 98]], PushBox.IDLE, HurtBox.IDLE]],
+        ['hit-face-1', [[[362, 345, 72, 91], [36, 90]], PushBox.IDLE, HurtBox.IDLE]],
+        ['hit-face-2', [[[443, 347, 82, 89], [41, 88]], PushBox.IDLE, HurtBox.IDLE]],
+        ['hit-face-3', [[[545, 350, 96, 86], [48, 87]], PushBox.IDLE, HurtBox.IDLE]],
 
         // Cammy Hit in the body
-        ['hit-body-1', [[[5, 348, 72, 88], [36, 120]], PushBox.IDLE, HurtBox.IDLE]],
-        ['hit-body-2', [[[86, 353, 88, 83], [44, 119]], PushBox.IDLE, HurtBox.IDLE]],
-        ['hit-body-3', [[[194, 336, 81, 100], [41, 113]], PushBox.IDLE, HurtBox.IDLE, [-82, -85, 60, 26]]],
+        ['hit-body-1', [[[5, 348, 72, 88], [36, 88]], PushBox.IDLE, HurtBox.IDLE]],
+        ['hit-body-2', [[[86, 353, 88, 83], [44, 83]], PushBox.IDLE, HurtBox.IDLE]],
+        ['hit-body-3', [[[194, 336, 81, 100], [41, 100]], PushBox.IDLE, HurtBox.IDLE, [-82, -85, 60, 26]]],
         
-        // Cammy Hit in the body
-        ['stun-1', [[[6, 2011, 65, 88], [33, 120]], PushBox.IDLE, HurtBox.IDLE]],
-        ['stun-2', [[[87, 2010, 64, 89], [32, 119]], PushBox.IDLE, HurtBox.IDLE]],
-        ['stun-3', [[[170, 2011, 62, 88], [31, 113]], PushBox.IDLE, HurtBox.IDLE, [-82, -85, 60, 26]]],
+        // Cammy stun
+        ['stun-1', [[[6, 2011, 65, 88], [33, 103]], PushBox.IDLE, HurtBox.IDLE]],
+        ['stun-2', [[[87, 2010, 64, 89], [32, 104]], PushBox.IDLE, HurtBox.IDLE]],
+        ['stun-3', [[[170, 2011, 62, 88], [31, 103]], PushBox.IDLE, HurtBox.IDLE, [-82, -85, 60, 26]]],
     ]);
 
     animations = {

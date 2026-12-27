@@ -1,8 +1,8 @@
 import { HitSplash } from './HitSplash.js';
 
 export class HeavyHitSplash extends HitSplash {
-    constructor(x, y, playerId, onEnd) {
-        super(x, y, playerId, onEnd);
+    constructor(x, y, playerId,time, onEnd) {
+        super(x, y, playerId,time, onEnd);
 
         this.frames = [
 
