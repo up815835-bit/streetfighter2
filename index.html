@@ -1,46 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Street Fighter 2</title>
-    <style>
-        html, 
-        body {
-            padding: 0;
-            margin: 0;
-            height: 100%;
-        }
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Street Fighter 2</title>
+        <style>
+            html, 
+            body {
+                padding: 0;
+                margin: 0;
+                height: 100%;
+            }
 
-        body {
-            display: flex;
-        }
-        body,
-        canvas {
-             background-color: black;
-            /*margin: 0;*/
-        }
+            body {
+                display: flex;
+            }
+            body,
+            canvas {
+                background-color: black;
+                /*margin: 0;*/
+            }
 
-        canvas {
-            width: 100%;
-            object-fit: cover;
-            Image-rendering: crisp-edges;
-            Image-rendering: pixelated;
-        }
+            canvas {
+                flex-shrink: 1 ;
+                width: 100%;
+                object-fit: contain;
+                Image-rendering: crisp-edges;
+                Image-rendering: pixelated;
+            }
 
-        img {
-            display: absolute;   
-        } /* Introducing image with img; the browser loads it while parsing the HTML. */
+            img {
+                display:none;   
+            } /* Introducing image with img; the browser loads it while parsing the HTML. */
 
        
-    </style>
-    <script type="module" src="./src/index.js"></script>
-</head>
-<body>
-    <canvas width = "384" height="224"></canvas>
-    <img src="./images/background.png" alt="background" hidden/>
-    <img src="./images/misc.png" alt = "misc" hidden/>
-    <img src="./images/sagat.png" alt="sagat" hidden/>
-    <img src="./images/cammy.png" alt="cammy" hidden/>
-</body>
+        </style>
+        <script type="module" src="./src/index.js"></script>  
+    </head>
+    <body>
+        <canvas></canvas>
+        <img src="./images/ken-stage.png" alt="stage" />
+        <img src="./images/misc.png" alt = "misc" />
+        <img src="./images/shadow.png" alt = "shadow" />  
+        <img src="./images/decals.png" alt = "decals" />
+        <img src="./images/sagat.png" alt="sagat" />
+        <img src="./images/cammy.png" alt="cammy" />
+        
+        <!-- <audio>
+            id ="theme-ken" 
+            src="sounds/theme-ken-main cps1.mp3" 
+            preload ="auto" 
+            loop>
+        </audio> -->
+    </body>
 </html>

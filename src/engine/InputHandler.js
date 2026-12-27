@@ -1,5 +1,6 @@
-import { Control, controls, GamepadThumbstick } from './constants/control.js'
-import { FighterDirection } from './constants/fighter.js';
+import { Control, GamepadThumbstick } from '../constants/control.js'
+import { controls } from '../config/controls.js';
+import { FighterDirection } from '../constants/fighter.js';
 
 const heldKeys = new Set();
 const pressedKeys = new Set(); 
@@ -29,7 +30,7 @@ function handleGamepadConnected (event) {
 }
 
 function handleGamepadDisconnected (event) {
-    const { gamepad: { index, axes, buttons } } = event;
+    const { gamepad: { index } } = event;
     
     gamePads.delete(index);
 }
@@ -50,7 +51,7 @@ export function registerGamepadEvents(){
     window.addEventListener('gamepaddisconnected', handleGamepadDisconnected);    
 }
 
-export function pullGamepads() {
+export function pollGamepads() {
     for (const gamePad of navigator.getGamepads()) {
         if (!gamePad) continue;
 
@@ -58,6 +59,7 @@ export function pullGamepads() {
             const {index, axes, buttons} = gamePad;
 
             gamePads.set(index, {axes, buttons});
+            
             for (const button in buttons) { 
                 const key = `${gamePad.index}-${button}`;
 
@@ -65,7 +67,7 @@ export function pullGamepads() {
                     pressedButtons.delete(key);
                 }
             }
-        }
+        }    
     }
 }
 
@@ -88,7 +90,8 @@ export function isButtonPressed(padId, button) {
     const jet = `${padId}-${button}`;
 
     if (isButtonDown(padId, button) && !pressedButtons.has(key)) {
-
+        pressedButtons.add(key);
+        return true;
     }
 
     return false;
@@ -101,7 +104,7 @@ export const isControlDown = (id, control) => isKeyDown(controls[id].keyboard[co
     || isButtonDown(id, controls[id].gamePad[control]);
 
 export const isControlPressed = (id, control) => isKeyPressed(controls[id].keyboard[control])
-    || isButtonPressed(id, controls[id].gamePad[Control.LEFT])
+    || isButtonPressed(id, controls[id].gamePad[control])
 
 export const isLeft = (id) => isKeyDown(controls[id].keyboard[Control.LEFT])
     || isButtonDown(id, controls[id].gamePad[Control.LEFT])
@@ -126,7 +129,7 @@ export const isUp = (id) => isKeyDown(controls[id].keyboard[Control.UP])
     );
 
 export const isDown = (id) => isKeyDown(controls[id].keyboard[Control.DOWN])
-    || isButtonDown(id, controls[id].gamePad[Control.LEFT])
+    || isButtonDown(id, controls[id].gamePad[Control.DOWN])
     || IsAxeGreater(id,
         controls[id].gamePad[GamepadThumbstick.VERTICAL_AXE_ID],
         controls[id].gamePad[GamepadThumbstick.DEAD_ZONE],

@@ -15,30 +15,30 @@
 ```javascript
 // 1. GAME VIEWPORT SETUP
 // Defines the fixed internal resolution so physics match classic arcade scales.
-const GameViewport = { WIDTH: 384, HEIGHT: 224 };
-let position; 
+// const GameViewport = { WIDTH: 384, HEIGHT: 224 };
+// let position; 
 
-// 2. INITIALIZATION
-// Waits for HTML assets to load fully before executing the script.
-window.onload = function() {
-    const canvas = document.querySelector('canvas');
-    const context = canvas.getContext('2d');
-    const sagat = document.querySelectorAll('img'); // Grabs all images into a list
+// // 2. INITIALIZATION
+// // Waits for HTML assets to load fully before executing the script.
+// window.onload = function() {
+//     const canvas = document.querySelector('canvas');
+//     const context = canvas.getContext('2d');
+//     const sagat = document.querySelectorAll('img'); // Grabs all images into a list
     
-    // Centers the character frame using Sagat's specific width/height dimensions.
-    position = {
-        x: GameViewport.WIDTH / 2 - sagat[0].width / 2,
-        y: GameViewport.HEIGHT / 2 - sagat[0].height / 2
-    };
+//     // Centers the character frame using Sagat's specific width/height dimensions.
+//     position = {
+//         x: GameViewport.WIDTH / 2 - sagat[0].width / 2,
+//         y: GameViewport.HEIGHT / 2 - sagat[0].height / 2
+//     };
     
-    // 3. THE GAME LOOP
-    // Runs infinitely to clear, recalculate, and redraw the screen.
-    function frame() {
-        context.drawImage(sagat[1], 0, 0, GameViewport.WIDTH, GameViewport.HEIGHT); // Draws background
-        context.drawImage(sagat[0], position.x, position.y);                        // Draws player sprite
-        window.requestAnimationFrame(frame); // Loops to the next monitor refresh cycle
-    }
-    window.requestAnimationFrame(frame); // Spawns the loop
+//     // 3. THE GAME LOOP
+//     // Runs infinitely to clear, recalculate, and redraw the screen.
+//     function frame() {
+//         context.drawImage(sagat[1], 0, 0, GameViewport.WIDTH, GameViewport.HEIGHT); // Draws background
+//         context.drawImage(sagat[0], position.x, position.y);                        // Draws player sprite
+//         window.requestAnimationFrame(frame); // Loops to the next monitor refresh cycle
+//     }
+//     window.requestAnimationFrame(frame); // Spawns the loop
 
     //Introduction of modules: it provides a way for frontend developers to split code pver multiple files and then reference from within other files, p.s defer attribute can be removed when using module
 
