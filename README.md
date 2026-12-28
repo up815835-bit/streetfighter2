@@ -1,3 +1,23 @@
+KINDLY PRESS THE BLACK SCREEN TO PLAY xD
+constructive criticism always appreciated 
+
+Ce jeux/code est du copier coller from a software developer called Anthony Sherratt je ne vais pas vous mentir. Outside of the scope of the tutorial I will be adding the following:
+
+crouching moves
+jumping moves
+special moves
+blocking mechanic
+unique moves
+3d-character models to 2d sprites from usfiv will be and are not limted to 
+Juri
+C-Viper
+Rose
+Ibuki/(maybe Guy)
+Abel
+Gen/Gouken
+Dudley
+
+
 # Street Fighter II Clone - Development Notes
 
 Ce jeux/code est du copier coller from a software developer called Anthony Sherratt je ne vais pas vous mentir. Outside of the scope of the tutorial I will be adding the following:
