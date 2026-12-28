@@ -35,7 +35,7 @@ export const FighterHurtBox = {
 export const FighterAttackBaseData = {
     [FighterAttackStrength.LIGHT]: {
         score:100,
-        damage: 12,
+        damage: 3,
         slide:{
             velocity: -12 * FRAME_TIME,
             friction: 600,
@@ -43,7 +43,7 @@ export const FighterAttackBaseData = {
     },
     [FighterAttackStrength.MEDIUM]: {
         score:300,
-        damage: 20, 
+        damage: 5, 
         slide:{
             velocity: -16 * FRAME_TIME,
             friction: 600,
@@ -51,7 +51,7 @@ export const FighterAttackBaseData = {
     },
     [FighterAttackStrength.HEAVY]: {
         score:500,
-        damage: 20, 
+        damage: 10, 
         slide:{
             velocity: -22 * FRAME_TIME,
             friction: 800,

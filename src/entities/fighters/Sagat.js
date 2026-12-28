@@ -14,7 +14,7 @@ export class Sagat extends Fighter {
         ['idle-1', [[[3,788, 74,117],[37,112]], PushBox.IDLE, HurtBox.IDLE]],
         ['idle-2', [[[84,786, 74,119],[37,114]], PushBox.IDLE, HurtBox.IDLE]],
         ['idle-3', [[[165,785, 74,120],[37,115]], PushBox.IDLE, HurtBox.IDLE]],
-        ['idle-4', [[[246,790, 74,115],[37,110]], PushBox.IDLE, HurtBox.IDLE]],
+        ['idle-4', [[[258,790, 74,115],[37,110]], PushBox.IDLE, HurtBox.IDLE]],
 
 
         //sagat moves forwards

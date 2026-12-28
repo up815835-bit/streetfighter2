@@ -6,7 +6,7 @@ import { SkewedFloor } from './shared/SkewedFloor.js';
 
 export class KenStage { 
     image = (document.querySelector('img[alt="stage"]')); // this is how we can access the image of the background that we added to the HTML file.
-    // music = document.querySelector('audio')
+    music = document.querySelector('audio#theme-ken');
     floor = new SkewedFloor(this.image, [8, 392, 896, 56]);
 
     frames = new Map ([
@@ -115,7 +115,10 @@ export class KenStage {
         animationDelay: 18,
         animationBob: [0, -1, -2, -3, -4, -3, -2, -1],
     };   
-
+    
+    constructor() {
+        this.music.play();
+    }
         
     updateBoat(time) {
         if (time.previous > this.boat.animationTimer + this.boat.animationDelay * FRAME_TIME) {
@@ -236,9 +239,7 @@ export class KenStage {
         this.drawLargeBollards(context, camera);
     }
     
-    constructor() {
-    //     this.music.play();
-    }
+
 }
         // this.drawLargeWoodenCrates(context, camera);
         // context.drawImage(this.image, 0, 0, ) // context.canvas.width, context.canvas.height); // this draws the background image which will cover the canvas

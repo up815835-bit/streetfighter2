@@ -60,7 +60,7 @@ function drawCross (context, camera, position, color) {
             drawBox(context, camera, position, direction, hurtBox, '#7777FF');
         }
         //
-        drawBox(context, camera, position, direction, Object.values(boxes.hit), '#ff0000');
+        drawBox(context, camera, position, -direction, Object.values(boxes.hit), '#ff0000');
         
         drawCross(context, camera, position, '#FFFFFF');
     }

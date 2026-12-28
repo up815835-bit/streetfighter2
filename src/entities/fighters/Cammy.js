@@ -62,7 +62,7 @@ export class Cammy extends Fighter {
         ['jump-up-7', [[[1086, 492, 57, 121],[29,96]],PushBox.JUMP]],
 
         // Cammy jumps Forwards/Backwards
-        ['jump-roll-6', [[[598, 499, 75, 89],[38,76]],PushBox.JUMP]],
+        ['jump-roll-6', [[[595, 499, 78, 103],[39,76]],PushBox.JUMP]],
         ['jump-roll-5', [[[469, 510, 104, 55],[52,60]],PushBox.JUMP]],
         ['jump-roll-4', [[[376,485, 82, 64],[41,64]],PushBox.JUMP]],
         ['jump-roll-3', [[[258, 462, 100, 93],[50,78]],PushBox.JUMP]],

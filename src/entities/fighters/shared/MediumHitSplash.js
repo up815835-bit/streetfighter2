@@ -6,7 +6,7 @@ export class MediumHitSplash extends HitSplash {
 
         this.frames = [
 
-            //PLayer 1
+            //Player 1
             [[13, 41, 14, 15], [7, 7]],
             [[34, 39, 21, 19], [10, 7]],
             [[64, 39, 21, 19], [10, 9]],

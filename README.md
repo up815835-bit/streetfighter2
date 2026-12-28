@@ -1,5 +1,21 @@
 # Street Fighter II Clone - Development Notes
 
+Ce jeux/code est du copier coller from a software developer called Anthony Sherratt je ne vais pas vous mentir. Outside of the scope of the tutorial I will be adding the following:
+
+crouching moves
+jumping moves
+special moves
+blocking mechanic
+unique moves
+3d-character models to 2d sprites from usfiv will be and are not limted to 
+Juri
+C-Viper
+Rose
+Ibuki/(maybe Guy)
+Abel
+Gen/Gouken
+Dudley
+
 ## 🥊 Code Differences Summary
 * **Image Selection:** Loaded both images into a list using `document.querySelectorAll('img')` instead of individual variables.
 * **The Bracket Fix:** Changed `const [sagat]` to `const sagat` so JavaScript keeps the full list instead of unpacking only the first item.
