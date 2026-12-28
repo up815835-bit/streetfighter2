@@ -6,7 +6,7 @@ import { SkewedFloor } from './shared/SkewedFloor.js';
 
 export class KenStage { 
     image = (document.querySelector('img[alt="stage"]')); // this is how we can access the image of the background that we added to the HTML file.
-    music = document.querySelector('audio#theme-ken');
+    music = document.querySelector('audio#theme-dudley');
     floor = new SkewedFloor(this.image, [8, 392, 896, 56]);
 
     frames = new Map ([
