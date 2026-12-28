@@ -1,4 +1,12 @@
 KINDLY PRESS THE BLACK SCREEN TO PLAY xD
+PLAYER1 CONTROLS - W        CTRL,ALT, SPACEBAR - Light, Medium, Heavy Punch        
+                 A   D       SHIFT,    Z,    X - Light, Medium, Heavy Kick
+                   S 
+
+PLAYER2 CONTROLS -  UP               J,K,L - Light, Medium, Heavy Punch
+        LEFT (NOT NUM LOCK)   RIGHT   B,N,M - Light, Medium, Heavy Kick
+                   DOWN 
+
 constructive criticism always appreciated 
 
 Ce jeux/code est du copier coller from a software developer called Anthony Sherratt je ne vais pas vous mentir. Outside of the scope of the tutorial I will be adding the following:
