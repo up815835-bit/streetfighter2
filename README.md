@@ -1,11 +1,13 @@
 KINDLY PRESS THE BLACK SCREEN TO PLAY xD
-PLAYER1 CONTROLS - W        CTRL,ALT, SPACEBAR - Light, Medium, Heavy Punch        
-                 A   D       SHIFT,    Z,    X - Light, Medium, Heavy Kick
-                   S 
+PLAYER1 CONTROLS - WASD - Up,Left,Down,Right      CTRL,ALT,SPACEBAR - Light, Medium, Heavy Punch        
+                                                  SHIFT,Z,X - Light, Medium, Heavy Kick
+                  
 
-PLAYER2 CONTROLS -  UP               J,K,L - Light, Medium, Heavy Punch
-        LEFT (NOT NUM LOCK)   RIGHT   B,N,M - Light, Medium, Heavy Kick
-                   DOWN 
+                   
+
+PLAYER2 CONTROLS - (Not Num Lock) Up,Left,Down,Right   J,K,L - Light, Medium, Heavy Punch
+                                                       B,N,M - Light, Medium, Heavy Kick
+                  
 
 constructive criticism always appreciated 
 
